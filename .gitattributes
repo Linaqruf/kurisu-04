@@ -1,1 +1,4 @@
 * -text
+*.jpg binary
+*.png binary
+*.moc3 binary

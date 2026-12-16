@@ -6,15 +6,15 @@
 <meta name="theme-color" content="#241521">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; script-src 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="description" content="Meet Kurisu in the lab at sunset. Wave hello, race her wink, or take one more photo. An unofficial STEINS;GATE fan project by Linaqruf.">
-<meta property="og:title" content="August Light · Kurisu 04">
-<meta property="og:description" content="Meet Kurisu in the lab at sunset. Wave hello, race her wink, or take one more photo. An unofficial STEINS;GATE fan project by Linaqruf.">
+<meta name="description" content="Try the free Kurisu 04 Live2D model in Promised Rinascimento. Preview expressions, physics and film moments, then download the VTube Studio model or editable PSD and Cubism files.">
+<meta property="og:title" content="Kurisu 04 · Promised Rinascimento">
+<meta property="og:description" content="Try the free Kurisu 04 Live2D model in Promised Rinascimento. Preview expressions, physics and film moments, then download the VTube Studio model or editable PSD and Cubism files.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://linaqruf.github.io/kurisu-04/">
-<meta property="og:image" content="https://linaqruf.github.io/kurisu-04/august-light.jpg">
+<meta property="og:image" content="https://linaqruf.github.io/kurisu-04/kurisu-04.jpg">
 <meta property="og:image:alt" content="Kurisu smiles in the lab with the setting sun behind her.">
 <meta name="twitter:card" content="summary_large_image">
-<title>August Light · Kurisu 04</title>
+<title>Kurisu 04 · Promised Rinascimento | Live2D model demo</title>
 <style>
 :root{color-scheme:dark;--cream:#fff8ec;--gold:#ffcf95;--line:#ffe7c336;--x:max(3.5vw,env(safe-area-inset-left),env(safe-area-inset-right),20px);--y:max(4vh,env(safe-area-inset-bottom),22px)}
 *{box-sizing:border-box}
@@ -132,42 +132,39 @@ main.full #roomWrap{filter:saturate(.82) brightness(.75) blur(4px)}
 .objects button,#tour{border-radius:9px;background:#ffe6d90d;padding:4px 11px;font-size:14px;text-align:left}
 .objects button:hover,#tour:hover,.times button:hover{background:#ffe6d91a}
 #tour{margin:0 0 14px;width:100%;gap:10px;color:var(--gold)}
-#mailbox{font:21px/1.36 Georgia;color:#fff4ec;margin-bottom:20px}
-#replies button{width:100%;border-top:1px solid var(--line);justify-content:flex-start;padding:12px 0;text-align:left;line-height:1.35}
-#replies button:before{content:'↳';color:var(--gold);margin-right:11px}
-#reply{margin-bottom:calc(82px + var(--y))}
-#callout,#objectHint{position:absolute;pointer-events:none;max-width:200px;background:#1a1024dc;border-radius:8px;box-shadow:0 2px 12px #16111a45;padding:6px 11px;font-size:13px}
-#callout{top:calc(var(--y) + 85px);left:var(--x);pointer-events:auto;color:var(--gold);gap:9px;border:1px solid #f1c69347;border-radius:28px;padding:5px 18px}
-#callout:before{content:'';background:var(--gold);width:6px;height:6px;border-radius:100%;box-shadow:0 0 10px #ffd195}
-.clean :is(#callout,#objectHint){display:none}
+
+#objectHint{position:absolute;pointer-events:none;max-width:200px;background:#1a1024dc;border-radius:8px;box-shadow:0 2px 12px #16111a45;padding:6px 11px;font-size:13px}
+
+
+.clean :is(#objectHint){display:none}
 #caption.spoken{font-size:clamp(21px,1.9vw,34px);max-width:min(42%,540px);text-wrap:balance}
 #caption:before{content:"";position:absolute;inset:-54px -110px -54px -115px;z-index:-1;background:radial-gradient(ellipse at 38% 54%,#170a20ba,transparent 70%)}
 #caption{isolation:isolate}
 @media(max-aspect-ratio:1/1){
  #visit .eyebrow{font-size:9px;gap:5px;letter-spacing:.1em}
  #visit .eyebrow:before{display:none}#visit .eyebrow svg{margin-left:0}
- #objectHint{display:none}#callout{top:73px;min-height:38px}
+ #objectHint{display:none}
  #caption.spoken{max-width:91%;font-size:22px}
- #reply{margin-bottom:var(--y)}
+
  #explore{margin:auto auto var(--y) var(--x)}
 }
 @media(max-width:374px){#explore{padding:12px 14px 18px}.times button{font-size:12px}#phase{letter-spacing:0}}
-@media(max-height:540px){#reply{margin-bottom:var(--y)}#caption.spoken{font-size:18px}#callout{top:68px}}
+@media(max-height:540px){#caption.spoken{font-size:18px}}
 
-/* Keep the conversation on the stage. The visitor sees her answer as it happens. */
+/* Model controls, wink test and camera. */
 #actions{display:flex;align-items:center;gap:9px;pointer-events:auto}
-#talk,#answers button,#print a,#again{background:#1c1325c9;backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:26px;padding:0 18px;gap:9px;min-height:48px;font-size:15px;font-weight:500}
-#talk svg{color:var(--gold)}
+#expressions,#answers button,#print a,#again{background:#1c1325c9;backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:26px;padding:0 18px;gap:9px;min-height:48px;font-size:15px;font-weight:500}
+#expressions svg{color:var(--gold)}
 #answers{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:17px;pointer-events:auto}
 #answers button{padding:5px 17px;min-height:44px;line-height:1.18}
-#answers button:hover,#talk:hover,#print a:hover,#again:hover{background:#352038f2;border-color:var(--gold)}
+#answers button:hover,#expressions:hover,#print a:hover,#again:hover{background:#352038f2;border-color:var(--gold)}
 #answers .done{padding:0;width:44px}
 #answers .return{display:none}
 .talking footer{display:none}
 .talking #exchange{position:absolute;left:var(--x);bottom:var(--y);max-width:min(70%,696px);pointer-events:none}
 .talking #caption.spoken{position:relative;inset:auto;max-width:min(36vw,505px)}
 .talking #shade{background:linear-gradient(180deg,#150e206b,transparent 23%),radial-gradient(ellipse 65% 62% at bottom left,#100a20eb,transparent)}
-.talking #callout{display:none}
+
 #print{width:fit-content;max-width:94vw;max-height:96dvh;margin:auto;padding:12px 12px 15px;background:#f9f3e9;border:0;border-radius:3px;color:#372431}
 #print::backdrop{background:#0f091db0;backdrop-filter:blur(5px)}
 #print img{display:block;max-height:calc(94dvh - 143px);max-width:min(82vw,910px);margin:0 auto}
@@ -180,8 +177,8 @@ main.full #roomWrap{filter:saturate(.82) brightness(.75) blur(4px)}
 #again:hover{color:var(--cream)}
 @media(max-width:690px),(max-aspect-ratio:1/1){
  #actions{gap:6px}
- #talk,#moments{padding:0 12px;font-size:14px;min-height:44px;gap:6px}
- #talk svg,#moments svg{width:18px}
+ #expressions,#moments{padding:0 12px;font-size:14px;min-height:44px;gap:6px}
+ #expressions svg,#moments svg{width:18px}
  #tip{max-width:39%}
  #tip svg{display:none}
  .talking #exchange,.talking #caption.spoken{max-width:calc(100vw - 2 * var(--x))}
@@ -198,14 +195,72 @@ main.full #roomWrap{filter:saturate(.82) brightness(.75) blur(4px)}
  #answers .done{flex-shrink:0}
 }
 @media(max-width:440px){
- #tip{font-size:12px}#moments svg,#talk svg{display:none}
- #actions{gap:5px}#talk,#moments{padding:0 11px;font-size:13px}
+ #tip{font-size:12px}#moments svg,#expressions svg{display:none}
+ #actions{gap:5px}#expressions,#moments{padding:0 11px;font-size:13px}
  #print a,#again{padding:0 11px}
  .talking #caption.spoken{font-size:21px}
 }
 @media(max-height:510px) and (min-aspect-ratio:1/1){
  .talking #exchange{max-width:92%}.talking #caption.spoken{max-width:42vw;font-size:17px}
  #answers{margin-top:9px;gap:5px}#answers button{font-size:13px;min-height:39px;padding:4px 12px}
+}
+/* Keep the demo label, model name and scene name together at every size. */
+#visit .model-type{margin:0 0 5px 2px;font-size:10px;letter-spacing:.18em}
+#visit .route{display:flex;align-items:center;gap:7px;margin:3px 0 0 2px;font:italic clamp(16px,1.25vw,22px)/1.2 Georgia,serif;color:#ffe1bb}
+#visit .route svg{width:14px;height:14px}
+#visit:hover .route{color:#fff}
+#poses .credit{margin-top:14px}
+#poses .row svg{color:var(--gold);width:19px;height:19px;margin:0}
+#reactions button:hover{background:#fff4da20}
+#download{display:inline-flex;align-items:center;justify-content:center;gap:9px;color:#2b1820;background:#ffdbad;text-decoration:none;font-weight:600;font-size:15px;min-height:48px;padding:0 19px;border-radius:28px;text-shadow:none;box-shadow:0 4px 18px #170a2638;white-space:nowrap}
+#download svg{height:16px;width:16px;stroke-width:2}
+#download:hover{background:#ffeacc}
+#download:focus-visible{outline-color:#fff}
+#actions>*{white-space:nowrap}
+@media(max-width:950px){
+ #actions{gap:7px}
+ #download,#moments,#expressions{font-size:14px;padding:0 14px;min-height:44px;gap:7px}
+ #tip{font-size:13px}
+}
+@media(max-width:760px){
+ #actions .long{display:none}
+ .capital{text-transform:uppercase}
+ #visit .model-type{margin:0 0 4px;font-size:9px;letter-spacing:.1em}
+ #visit .route{margin-left:0;font-size:15px;gap:3px}
+ #actions{gap:6px}
+ #actions>*{padding:0 12px}
+}
+@media(max-width:600px){
+ footer{flex-direction:column;gap:8px}
+ #actions{width:100%;justify-content:center}
+ #actions>*{flex:auto}
+ #tip{max-width:100%;font-size:13px;min-height:30px}
+ #caption{bottom:calc(var(--y) + 99px)}
+ .acting #caption{bottom:calc(var(--y) + 57px)}
+ .acting #tip{display:none}
+ header nav{padding:0 1px}
+ header nav button{width:35px}
+ #visit h1{font-size:25px}
+ #visit h1 svg{display:none}
+ #visit .route{font-size:14px}
+}
+@media(max-width:390px){
+ #actions>*{font-size:13px;padding:0 8px}
+ #visit .route{font-size:13px}
+ #visit .model-type{font-size:8px}
+}
+@media(max-width:345px){
+ #actions>*{padding:0 6px}
+ #download svg{display:none}
+ #visit .route svg{display:none}
+ #visit .route{font-size:12px}
+ header nav button{width:33px}
+}
+@media(max-height:510px) and (min-width:601px){
+ #visit .route{font-size:14px}
+ #visit .model-type{font-size:9px;margin-bottom:1px}
+ #actions .long{display:none}
+ .capital{text-transform:uppercase}
 }
 </style></head>
 <body>
@@ -215,7 +270,7 @@ main.full #roomWrap{filter:saturate(.82) brightness(.75) blur(4px)}
 <canvas id="figure" aria-label="Kurisu Makise in the lab. Move slowly or stroke her hair. Use the help menu for keyboard alternatives."></canvas>
 <div id="shade"></div><div id="spark"></div>
 <header>
-<button id="visit" title="Explore the lab (L)" aria-label="Explore the lab"><h1><svg viewBox="0 0 46 30" aria-hidden="true"><path d="M1 19h44M8 23h30M15 27h16M11 16a12 12 0 0 1 24 0M23 0v1M9 4l3 3M37 4l-3 3M3 12l4 1M43 12l-4 1"/></svg>August Light</h1><span class="eyebrow">Kurisu 04 · <span id="phase">Sunset</span><svg viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg></span></button>
+<button id="visit" title="Explore the lab (L)" aria-label="Explore the lab"><span class="eyebrow model-type">Live2D model demo</span><h1><svg viewBox="0 0 46 30" aria-hidden="true"><path d="M1 19h44M8 23h30M15 27h16M11 16a12 12 0 0 1 24 0M23 0v1M9 4l3 3M37 4l-3 3M3 12l4 1M43 12l-4 1"/></svg>Kurisu 04</h1><span class="route">Promised Rinascimento <svg viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg></span></button>
 <nav aria-label="View">
 <button id="view" aria-label="Full figure" title="Full figure (C)"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5M20 15v5h-5"/><circle cx="12" cy="9.5" r="2.6"/><path d="M8 16q4-6 8 0"/></svg></button>
 <button id="pause" title="Pause (P)" aria-label="Pause"><svg viewBox="0 0 24 24"><path id="play" stroke-width="2.8" d="M8 5v14M16 5v14"/></svg></button>
@@ -224,15 +279,24 @@ main.full #roomWrap{filter:saturate(.82) brightness(.75) blur(4px)}
 </nav>
 </header>
 <div id="exchange"><div id="caption" aria-live="polite" hidden><span class="eyebrow">Kurisu</span><span id="line"></span></div>
-<div id="answers" role="group" aria-label="Your reply" hidden></div></div>
+<div id="answers" role="group" aria-label="Preview controls" hidden></div></div>
 <footer>
 <button id="tip" aria-label="See touch controls"><svg viewBox="0 0 24 24"><path d="M4 3l16 8-7 2-2 7Z"/><path d="m13 13 6 6"/></svg><span id="touchHint">Move slowly. Try a head pat.</span></button>
-<div id="actions"><button id="talk" title="Talk to Kurisu (K)"><svg viewBox="0 0 24 24"><path d="M5 18a8.6 8.6 0 0 1-3-6.5C2 6.6 6.4 3 12 3s10 3.6 10 8.5S17.6 20 12 20q-2.4 0-4.3-.75L3 21zM8 10h8m-8 4h5"/></svg>Talk</button>
-<button id="moments"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4M11 9.5l3 2.5-3 2.5Z"/></svg>Film moments</button></div>
+<div id="actions"><button id="expressions" aria-label="Try expressions" title="Try expressions (K)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M7 10h3m5 0h.2M8.5 14q3.5 4 7 0"/></svg><span><span class="long">Try </span><span class="capital">e</span>xpressions</span></button>
+<button id="moments" aria-label="Film moments"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4M11 9.5l3 2.5-3 2.5Z"/></svg><span>Film<span class="long"> moments</span></span></button>
+<a id="download" aria-label="Download model" title="Free VTube Studio and editable files on GitHub" href="https://github.com/Linaqruf/kurisu-04/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer"><span>Download<span class="long"> model</span></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
 <button id="stop" hidden>End scene <svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
 </footer>
 <div id="restore" role="status" hidden>Tap the background to return</div>
 <button id="show" aria-label="Show controls" hidden><svg viewBox="0 0 24 24"><path d="M2 12q10-14 20 0-10 14-20 0Z"/><circle cx="12" cy="12" r="3"/></svg></button>
+<dialog id="poses" aria-labelledby="poseTitle">
+<h2><span id="poseTitle">Try expressions</span><button class="exit" aria-label="Close">✕</button></h2>
+<p>Preview the four reactions on buttons 3–6 in VTube Studio.</p>
+<div id="reactions"></div>
+<button class="row" data-play="rules"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="14" r="8"/><path d="M10 2h4m-2 0v4m6 2 2-2m-8 8 3-4"/></svg>Wink test</button>
+<button class="row" data-play="photo"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8q0-1 1-1h4l2-3h6l2 3h4q1 0 1 1v11q0 1-1 1H3q-1 0-1-1Z"/><circle cx="12" cy="13" r="4"/></svg>Take a photo</button>
+<div class="credit">All reactions and lines are scripted. Photos are saved on your device.</div>
+</dialog>
 <dialog id="scenes"><h2>One More Take<button class="exit" aria-label="Close">✕</button></h2>
 <p>Play a silent moment from the film.</p>
 <div id="takes"></div>
@@ -240,7 +304,7 @@ main.full #roomWrap{filter:saturate(.82) brightness(.75) blur(4px)}
 </dialog>
 
 <dialog id="explore">
-<h2>In the lab<button class="exit" aria-label="Close">✕</button></h2>
+<h2><span>Lab · <span id="phase">Sunset</span></span><button class="exit" aria-label="Close">✕</button></h2>
 <div class="times" role="group" aria-label="Time of day">
 <button data-i="0" title="Morning" aria-label="Morning"><svg viewBox="0 0 24 24"><path d="M2 18h20M6 21h12M6 15a6 6 0 0 1 12 0M12 6V1m-3 3 3-3 3 3M2 10l2 2M22 10l-2 2"/></svg>Morning</button>
 <button data-i="1" title="Afternoon" aria-label="Afternoon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>Afternoon</button>
@@ -250,25 +314,23 @@ main.full #roomWrap{filter:saturate(.82) brightness(.75) blur(4px)}
 <p>Tap the window to change the light. Try switching on the fan, then watch the steam above the mug.</p>
 <div class="objects">
 <button data-action="fan" id="motor">Turn on fan</button><button data-action="mug">Coffee break</button>
-<button data-action="wave">Run PhoneWave</button><button data-action="phone">Read D-Mail</button>
+<button data-action="wave">Run PhoneWave</button><button data-action="phone">Glance at phone</button>
 <button data-action="meter">Divergence meter</button><button data-action="calendar">Calendar</button>
 <button data-action="leaf">Window plant</button><button data-action="step">Small step</button>
 </div>
 </dialog>
-<dialog id="reply"><h2>D-Mail<button class="exit" aria-label="Close">✕</button></h2>
-<p id="mailbox" aria-live="polite"></p><div id="replies"></div></dialog>
 <dialog id="print" aria-label="Lab photo">
 <img id="snapshot" alt="Kurisu posing in the lab"><p id="inscription"></p>
-<div><button id="again">Retake</button><a id="save" download="August-Light.png">Save photo</a><button class="exit" aria-label="Close">✕</button></div>
+<div><button id="again">Retake</button><a id="save" download="Kurisu-04.png">Save photo</a><button class="exit" aria-label="Close">✕</button></div>
 </dialog>
-<button id="callout" hidden>Read D-Mail</button><div id="objectHint" hidden></div>
+<div id="objectHint" hidden></div>
 <dialog id="guide"><h2>How to play<button class="exit" aria-label="Close">✕</button></h2>
 <p><b>Wave hello.</b> Sweep back and forth beside her face with the pointer or one finger. Move slowly for her eyes to follow.</p>
 <p><b>Start on her hair</b> and sweep as far as you like. Lift to end the pat. Hold her cheek for a peek, tap her nose or touch either eye for a wink.</p>
 <p>In full view, gently tug a sleeve or <b>hold her hand</b> and move it a little. Press <b>3</b> for “A little space, please.”</p>
-<p><b>Talk (K)</b> to spend time together, test your reflexes or take a photo of the scene. Photos stay on this device. Tap the title to explore the lab.</p>
-<button id="tour">Explore the lab ↗</button><div id="reactions"></div>
-<p>Press C to change view, H to hide controls, P to pause or Esc to return. Press 1–8 for the VTube Studio shortcuts, L for the lab, F for the fan, T for PhoneWave or D for D-Mail.</p>
+<p><b>Try expressions (K)</b> for four motions, the wink test or a photo. The demo uses scripted lines and reactions. Tap the title to change the lighting.</p>
+<button id="tour">Explore the lab ↗</button>
+<p>Press C to change view, H to hide controls, P to pause or Esc to return. Press 1–8 here to preview the eight VTube Studio buttons, L for the lab, F for the fan, T for PhoneWave or D for a glance at the phone.</p>
 <div class="credit">Kurisu 04 by <a href="https://x.com/linaqruf_" target="_blank" rel="noopener noreferrer">@linaqruf_</a> × Astra<br>Unofficial STEINS;GATE fan model<br>Live2D Cubism · No camera or mic needed</div>
 <details><summary>Credits and terms</summary><pre>Live2D Cubism Core © Live2D Inc.
 
@@ -343,7 +405,7 @@ This is a fan project with no official affiliation or endorsement.
 </pre></details>
 </dialog>
 </main>
-<div id="loading" role="status"><b>August Light</b><span id="message">Opening the lab…</span><noscript>Enable JavaScript to see the live model.</noscript><a id="fallback" hidden href="https://youtu.be/-WYI47hMQYs" target="_blank" rel="noopener noreferrer">Watch One More Take instead ↗</a></div>
+<div id="loading" role="status"><b>Promised Rinascimento</b><span id="message">Opening the lab…</span><noscript>Enable JavaScript to see the live model.</noscript><a id="fallback" hidden href="https://youtu.be/-WYI47hMQYs" target="_blank" rel="noopener noreferrer">Watch One More Take instead ↗</a><a href="https://github.com/Linaqruf/kurisu-04/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">Download model ↗</a></div>
 <script>/**
  * Live2D Cubism Core
  * (C) 2019 Live2D Inc. All rights reserved.
@@ -15624,7 +15686,7 @@ function direct(parameters,clips,reduce){
 if(typeof module==='object')module.exports=direct
 
 'use strict'
-// All memories last for one visit to the lab.
+// The photo counter and best wink time are local to this tab.
 function waveDetector(){
  let side=0,start=0,y=0,tip=0,dir=0,turns=0,last=-10,cool=-10
  function reset(){side=dir=turns=0}
@@ -15650,33 +15712,15 @@ function waveDetector(){
 }
 
 function visitStory(random=Math.random,now=()=>performance.now()){
- let best=Infinity,round=0,photos=0,shared=false,seat=false
+ let best=Infinity,round=0,photos=0
  let state=null,delay=0,winkAt=0,signal=null
- const prompt=['Something on your mind?','You’ve been watching the clock.','You’re still here. Good.','Couldn’t sleep either?']
- const somewhere=['The first train just went by.','Can we open that window a little?','That rooftop turns gold for about three minutes.','You can see the last train from here.']
- const after=['I like the lab before anyone else gets here.','I take it back. We need the fan.','You noticed it too, then.','I counted the lit windows once. I lost track at forty.']
+ const back=['Expressions','menu']
  function scene(key,act,line,choices=[],side=1){
    state={key,act,line,choices,side};return state
  }
- function select(key,light=2,coffee=false){
-   const back=['Something else','start'],photo=['Take a photo','photo'],retry=['Try again','ready']
-   const offer=[seat?'Sit by the window':'Stay a while','stay']
+ function select(key){
+   const retry=['Try again','ready']
    switch(key){
-    case 'start':
-     return scene(key,'listen',shared?'I was hoping you’d come back.':prompt[light],[offer,['Wink test','rules'],photo],-1)
-    case 'stay':
-     seat=true
-     return scene(key,'thought',coffee?'You remembered the second coffee. Sit here.':somewhere[light],[['What are you thinking?','thinking'],['Sit quietly','quiet']],-1)
-    case 'thinking':
-     return scene(key,'thought','If you could keep just four seconds of today, which four?',[['This moment','here'],['When you smiled','smiled']],1)
-    case 'here':
-     shared=true
-     return scene(key,'portrait','Then stop looking at the clock. You’re missing them.',[photo,['Stay here','quiet'],back])
-    case 'smiled':
-     shared=true
-     return scene(key,'grin','That wasn’t part of the experiment. …Here. Once more.',[photo,['Stay here','quiet'],back],-1)
-    case 'quiet':
-     return scene(key,'listen',shared?'…Make it five seconds.':after[light],[], -1)
     case 'rules':
      return scene(key,'thought','Tap when I wink. Either eye counts. No guessing.',[['Ready','ready'],back])
     case 'ready':
@@ -15687,7 +15731,7 @@ function visitStory(random=Math.random,now=()=>performance.now()){
     case 'early':return scene(key,'cheek','I hadn’t even winked yet. Are you from the future?',[retry,back],-1)
     case 'late':return scene(key,'smile','…Well? Did you blink at the same time?',[retry,back])
     case 'photo':
-     return scene(key,'listen',photos?'You said one. …Fine. Which pose?':shared?'Four seconds, was it? Let’s keep one.':'Just one for the lab. How should I look?',
+     return scene(key,'listen','Choose a pose for the photo.',
        [['As you are','portrait'],['Smile','grin'],['Wink','photoWink']],-1)
     case 'portrait':case 'grin':case 'photoWink':
      delay=1.36
@@ -15703,7 +15747,7 @@ function visitStory(random=Math.random,now=()=>performance.now()){
    }
    if(state.key==='camera'&&(delay-=dt)<=0){
      photos++
-     return scene('print',null,photos===1?'One for the lab.':'All right. I like this one.')
+     return scene('print',null,'Kurisu 04 · Promised Rinascimento')
    }
  }
  // Start the stopwatch with the visible wink, never with the scheduled timeout.
@@ -15718,9 +15762,9 @@ function visitStory(random=Math.random,now=()=>performance.now()){
    const score=Math.max(0,Math.round(now-signal))
    const record=score<best&&isFinite(best)
    best=Math.min(best,score)
- const remark=record?'A new best. I’ll write that down.':score<220?'Wait. Are you reading my mind?':
+   const remark=record?'A new best. I’ll write that down.':score<220?'Wait. Are you reading my mind?':
     score<420?'You were watching pretty closely.':score>900?'Did I distract you?':'One more trial? For science.'
-   return scene('score',record?'grin':'smile',score+' ms. '+remark,[['Again','ready'],['Something else','start']],-1)
+   return scene('score',record?'grin':'smile',score+' ms. '+remark,[['Again','ready'],back],-1)
  }
  // The player can leave quietly without another line of dialogue.
  return {select,tick,tap,painted,expired,get state(){return state},get best(){return best},
@@ -15821,10 +15865,10 @@ let last=0,elapsed=0
 const stage=augustStage,scenery=$('scenery'),glass=$('effects'),g=glass.getContext('2d')
 const hours=['Morning','Afternoon','Sunset','Night']
 const lights=[...document.querySelectorAll('.times button')]
-const panel=$('explore'),reply=$('reply'),hint=$('objectHint')
-const propLabels={fan:'Desk fan',calendar:'August 2010',meter:'Divergence meter',leaf:'Window plant',phone:'Read D-Mail',wave:'Run PhoneWave',mug:'Coffee break',window:'Change the light'}
+const panel=$('explore'),poses=$('poses'),hint=$('objectHint')
+const propLabels={fan:'Desk fan',calendar:'August 2010',meter:'Divergence meter',leaf:'Window plant',phone:'Glance at the phone',wave:'Run PhoneWave',mug:'Coffee break',window:'Change the light'}
 let light=2,requested=2,layer,oldLayer,cross=1,scene,lookX=0,lookY=0,px=0,py=0
-let wind=false,flow=stage.still(),testAt=-30,phoneAt=-30,notify=false,tests=0,answered=false
+let wind=false,flow=stage.still(),testAt=-30,phoneAt=-30,notify=false,tests=0
 let subtitle='',until=-1,hover='',hoverAt=0,focus=0,focusUntil=0,pan=0
 const labelFor={fan:1103,mug:960,calendar:73,meter:72,leaf:1240,wave:272,phone:520}
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x))
@@ -15883,7 +15927,7 @@ function changePhase(i,react=true){
    if(oldLayer)oldLayer.style.opacity='1'
    layer=div;light=i;cross=!oldLayer||reduced||paused?1:0
    div.style.opacity=String(cross);scenery.append(div);lab.dataset.light=String(i)
-   if(react&&until===previousLine&&!visit.state&&!hold&&!film&&!paused&&!reply.open&&!scenes.open&&!guide.open&&!panel.open&&!print.open){
+   if(react&&until===previousLine&&!visit.state&&!hold&&!film&&!paused&&!poses.open&&!scenes.open&&!guide.open&&!panel.open&&!print.open){
      director.gesture(['smile','listen','listen','read'][i],-1)
      say(['The first train’s already running.','Another hot afternoon in Akihabara.','Stay until the lights come on?','Just us and the last train.'][i])
    }
@@ -15933,9 +15977,9 @@ function ambient(dt){
    hint.textContent=propLabels[hover];hint.hidden=false
  }else hint.hidden=true
  if(notify&&elapsed>=phoneAt){
-   notify=false;$('callout').hidden=false
-   if(!film&&!hold&&!reply.open&&!scenes.open&&!guide.open&&!panel.open&&!visit.state&&!print.open){
-     director.gesture('read',-1);say('The message arrived first. Check the phone.',3.7)
+   notify=false
+   if(!film&&!hold&&!poses.open&&!scenes.open&&!guide.open&&!panel.open&&!visit.state&&!print.open){
+     director.gesture('read',-1);say('…Four seconds early.',3.7)
    }
  }
 }
@@ -15947,43 +15991,11 @@ function props(){
  stage.effects(g,reduced&&!tests?0:elapsed,testAt,phoneAt,flow.air,arc)
  augustFan(g,light,flow.spin,flow.rotor)
 }
-const letters={
- open:['Someone sent a message four seconds before we switched it on.',['Check the timestamp','stamp'],['“Was it you?”','you']],
- stamp:['Look at the date. August 13th, 2010. Tomorrow.',['Read the message','read'],['Run the test again','test']],
- read:['“Buy two coffees. You won’t be working alone tonight.”',['“I’ll get them.”','coffee'],['“You wrote that, didn’t you?”','caught']],
- you:['I haven’t written it yet. …Wait. That sounded ridiculous.',['“A little.”','laugh'],['Keep reading','read']],
- after:['The banana changed before the timer did. And the phone says we already know why.',['Read the message','read'],['Check the time','stamp']]
-}
-function mail(k=tests?'after':'open'){
- leaveTalk()
- if(paused)freeze(false)
- if(clean)hud(false)
- focusUntil=0;notify=false;$('callout').hidden=true
- say('');director.end()
- if(!letters[k]){
-   reply.close()
-   if(k==='test'){testAt=-30;use('wave',true);return}
-   if(k==='coffee'){answered=true;director.gesture('smile');say('I’ll save you the seat by the window.')}
-   if(k==='caught'){director.play(2);say('…Don’t make me say it out loud.')}
-   if(k==='laugh'){director.play(4);say('All right, all right. Let me try that again.')}
-   return
- }
- director.gesture(k==='stamp'?'notice':'read',-1)
- const [message,...options]=letters[k]
- $('mailbox').textContent=message
- $('replies').replaceChildren()
- for(const [label,to] of options){
-   const b=document.createElement('button')
-   b.textContent=label;b.onclick=()=>mail(to);$('replies').append(b)
- }
- if(!reply.open)openPanel(reply)
- $('replies').firstChild.focus({preventScroll:true})
-}
 function use(zone,fromMenu=false){
  leaveTalk()
  if(paused)freeze(false)
  clearHover()
- if(zone==='phone'){mail();return}
+ if(zone==='phone'){director.gesture('read',-1);say('…One missed call.');return}
  if(zone==='window'){changePhase((requested+1)%4);return}
  const center=labelFor[zone]
  if(fromMenu&&center&&scene.w/scene.h<1.32){
@@ -15993,7 +16005,6 @@ function use(zone,fromMenu=false){
  if(zone==='wave'){
    if(elapsed-testAt<2.2)return
    testAt=elapsed;phoneAt=elapsed+1.72;notify=true;tests++
-   $('callout').hidden=true
    director.gesture('notice',-1);say(tests===1?'Watch the banana. Don’t blink.':'One more test. Keep an eye on the phone.',1.75)
    return
  }
@@ -16007,8 +16018,7 @@ function use(zone,fromMenu=false){
  const reaction={mug:'smile',meter:'notice',calendar:'read',leaf:'listen',step:'step',hand:'hand',sleeve:'hem'}[zone]
  if(reaction){
    director.gesture(reaction,center<672?-1:1)
-   if(zone==='mug'&&answered)say('Two coffees. Right on time.')
-   else aside(zone)
+   aside(zone)
  }
 }
 function explore(){
@@ -16017,7 +16027,6 @@ function explore(){
  openPanel(panel)
 }
 $('visit').onclick=$('tour').onclick=explore
-$('callout').onclick=()=>mail()
 for(const [i,b] of lights.entries())b.onclick=()=>{panel.close();if(paused)freeze(false);focusUntil=0;changePhase(i)}
 for(const btn of panel.querySelectorAll('[data-action]'))btn.onclick=()=>{panel.close();use(btn.dataset.action,true)}
 await changePhase(2,false)
@@ -16063,7 +16072,7 @@ function openPanel(panel){
 $('moments').onclick=()=>openPanel(scenes)
 $('help').onclick=$('tip').onclick=()=>openPanel(guide)
 $('stop').onclick=()=>{director.end();if(paused)freeze(false)}
-for(const dialog of [scenes,guide,reply,panel,print]){
+for(const dialog of [scenes,guide,poses,panel,print]){
  dialog.querySelector('.exit').onclick=()=>dialog.close()
  dialog.onclick=e=>{
   if(e.target!==dialog)return
@@ -16075,6 +16084,7 @@ function cue(n){
  leaveTalk();release()
  if(guide.open)guide.close()
  if(scenes.open)scenes.close()
+ if(poses.open)poses.close()
  if(paused)freeze(false)
  focusUntil=0;say("");director.play(n)
  // The old lab's personal-space line belongs with 04's authored fluster.
@@ -16095,18 +16105,18 @@ for(const i of [0,1,6,7,2,3,4,5]){
  b.onclick=()=>cue(i)
 }
 addEventListener('keydown',e=>{
- if(lab.inert||e.altKey||e.metaKey||e.ctrlKey||guide.open||scenes.open||panel.open||reply.open||print.open)return
+ if(lab.inert||e.altKey||e.metaKey||e.ctrlKey||guide.open||scenes.open||panel.open||poses.open||print.open)return
  const k=e.key.toLowerCase()
  if((k===' '||k==='enter')&&visit.state&&(performance.now()<settleUntil||e.repeat)){e.preventDefault();return}
  if(e.repeat)return
  if(visit.waiting&&k===' '){e.preventDefault();showBeat(visit.tap(performance.now()));return}
  if((visit.waiting||visit.state?.key==='camera')&&k!=='escape'&&k!=='p')return
  if(/^(?:[1-8kltdfhpc?]|escape)$/.test(k)){release();clearHover();wave.reset()}
- if(k==='k'){if(visit.state)leaveTalk(true);else choose('start');return}
+ if(k==='k'){openPanel(poses);return}
  if(k==='escape'&&visit.state){leaveTalk(true);return}
  if(k==='l')explore()
  if(k==='t')use('wave',true)
- if(k==='d')mail()
+ if(k==='d')use('phone',true)
  if(k==='f')use('fan',true)
  if(k==='h')hud(!clean)
  if(k==='p')freeze(!paused)
@@ -16120,7 +16130,7 @@ function leaveTalk(refocus=false){
  settleUntil=0
  visit.select('close');director.end();choices.replaceChildren();choices.hidden=true
  lab.classList.remove('talking');say('')
- if(refocus)$('talk').focus({preventScroll:true})
+ if(refocus)$('expressions').focus({preventScroll:true})
 }
 function showBeat(beat){
  const {key,act,line,choices:replies,side}=beat
@@ -16129,12 +16139,6 @@ function showBeat(beat){
  if(act==='watch')director.watch()
  else director.gesture(act,side)
  if(key==='signal')return
- const quiet=key==='quiet'
- if(quiet){
-   visit.select('close');lab.classList.remove('talking')
-   choices.replaceChildren();choices.hidden=true
-   say(line,4);director.speak(line);return
- }
  if(key!=='camera'&&key!=='ready')director.speak(line)
  say(line,Infinity)
  choices.replaceChildren();choices.hidden=false
@@ -16144,8 +16148,8 @@ function showBeat(beat){
    b.textContent=label;b.onclick=()=>{if(performance.now()>=settleUntil)choose(id)};choices.append(b)
  }
  const done=document.createElement('button')
- done.setAttribute('aria-label','End conversation');done.className='done'
- done.innerHTML='<span class="cross">✕</span><span class="return">Back to lab</span>'
+ done.setAttribute('aria-label','Back to model');done.className='done'
+ done.innerHTML='<span class="cross">✕</span><span class="return">Back to model</span>'
  done.onclick=()=>leaveTalk(true);choices.append(done)
  if(replies.length)choices.firstChild.focus({preventScroll:true})
  else if(document.activeElement instanceof HTMLElement)document.activeElement.blur()
@@ -16154,13 +16158,15 @@ function choose(id){
  if(paused)freeze(false)
  if(clean)hud(false)
  focusUntil=0;release();director.leave();clearHover();wave.reset()
- showBeat(visit.select(id,light,answered))
+ if(id==='menu'){openPanel(poses);return}
+ showBeat(visit.select(id))
 }
-$('talk').onclick=()=>choose('start')
+$('expressions').onclick=()=>openPanel(poses)
+for(const btn of poses.querySelectorAll('[data-play]'))btn.onclick=()=>{poses.close();choose(btn.dataset.play)}
 $('again').onclick=()=>{print.close();choose('photo')}
 print.addEventListener('close',()=>{
  $('snapshot').removeAttribute('src');$('save').removeAttribute('href')
- if(!visit.state)$('talk').focus({preventScroll:true})
+ if(!visit.state&&!poses.open)$('expressions').focus({preventScroll:true})
 })
 
 // Capture the scene during the very draw that displays it. A WebGL back
@@ -16193,7 +16199,7 @@ function photograph(){
  }
  ink.filter=getComputedStyle(c).filter;ink.drawImage(c,0,0)
  const file=paper.toDataURL('image/png')
- $('save').download='August-Light-'+hours[light]+'-'+visit.photos+'.png'
+ $('save').download='Kurisu-04-Promised-Rinascimento-'+hours[light]+'-'+visit.photos+'.png'
  $('snapshot').src=$('save').href=file
  $('inscription').textContent=visit.state.line
  leaveTalk();print.showModal()

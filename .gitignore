@@ -1,0 +1,10 @@
+# Local edits and exported release archives
+*.psd
+*.cmo3
+*.can3
+*.zip
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
