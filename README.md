@@ -1,6 +1,6 @@
 # Kurisu 04
 
-A free, full-body **Makise Kurisu** fan model for **VTube Studio** and **Live2D Cubism**. This is the brown-jacket model from [*One More Take*](https://youtu.be/-WYI47hMQYs).
+A free, full-body **Makise Kurisu** fan model for **VTube Studio** and **Live2D Cubism**. This is the brown-jacket model from [*One More Take*](https://youtu.be/epWNNOHI7Gw).
 
 [**Try the live demo**](https://linaqruf.github.io/kurisu-04/) · [**Download v1.0.0**](https://github.com/Linaqruf/kurisu-04/releases/tag/v1.0.0) · [Controls](#controls) · [Edit the rig](EDITING.md) · [Sharing terms](LICENSE.md)
 
@@ -43,14 +43,14 @@ Count the circles on the right **from top to bottom**. Keyboard shortcuts are of
 
 | Circle | Motion | What to watch for |
 | ---: | --- | --- |
-| 1 | [Hey. Up here.](https://youtu.be/-WYI47hMQYs?t=0) | She catches your eye and tilts her head. |
-| 2 | [Just one photo](https://youtu.be/-WYI47hMQYs?t=12) | Zoom out to see the weight shift and heel lift. |
+| 1 | [Hey. Up here.](https://youtu.be/epWNNOHI7Gw?t=0) | She catches your eye and tilts her head. |
+| 2 | [Just one photo](https://youtu.be/epWNNOHI7Gw?t=12) | Zoom out to see the weight shift and heel lift. |
 | 3 | Flustered | She turns away with a blush. |
 | 4 | Wink | A quick one-eye smile. |
 | 5 | Giggle | Her shoulders bounce. |
 | 6 | Pleased | A softer smile and a lingering head tilt. |
-| 7 | [I wasn’t ready!](https://youtu.be/-WYI47hMQYs?t=88) | The shutter catches her mid-laugh. |
-| 8 | [Get in the picture](https://youtu.be/-WYI47hMQYs?t=99) | She leans in and closes her eyes for the last smile. |
+| 7 | [I wasn’t ready!](https://youtu.be/epWNNOHI7Gw?t=88) | The shutter catches her mid-laugh. |
+| 8 | [Get in the picture](https://youtu.be/epWNNOHI7Gw?t=99) | She leans in and closes her eyes for the last smile. |
 
 The four linked motions use Kurisu’s performance data from *One More Take*. They play silently. Leave physics on for the follow-through in her hair and tie. To try another [motion](model/Kurisu04/animations), reassign one of the eight circles in a copy of the profile.
 
@@ -71,9 +71,9 @@ To start editing, extract the editable ZIP and open **`Kurisu04.cmo3`** beside *
 
 ## One More Take
 
-[![Watch One More Take on YouTube. Kurisu waits beside the lab window in Akihabara.](assets/One-More-Take.jpg)](https://youtu.be/-WYI47hMQYs)
+[![Watch One More Take on YouTube. Kurisu waits beside the lab window in Akihabara.](assets/One-More-Take.jpg)](https://youtu.be/epWNNOHI7Gw)
 
-[Watch the film](https://youtu.be/-WYI47hMQYs) · 1 min 48 s · English dialogue on screen
+[Watch the film](https://youtu.be/epWNNOHI7Gw) · 1 min 48 s · English dialogue on screen
 
 **Why 04?** I named the file *Kurisu 04* because this was the fourth iteration of our Live2D model. Only later did I realize she was [Lab Member No. 004](https://steinsgate.jp/15th/live/) all along. I wish I could say we planned that. ❤️
 
