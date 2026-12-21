@@ -1,6 +1,6 @@
 # Editing Kurisu 04
 
-[Back to the model](README.md) · [Sharing terms](LICENSE.md)
+[Back to Kurisu 04](KURISU-04.md) · [Sharing terms](LICENSE.md)
 
 ## Choose the file to change
 
