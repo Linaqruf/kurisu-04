@@ -16217,7 +16217,12 @@ async function prepare(slot){
     (slot!==pack.assets[0]&&!ids.slice(0,Math.min(67,count)).every((k,i)=>k===actors[0].ids[i])))
    throw Error('Unexpected model data for '+slot.look)
  const pick=afterPick.create(model,sheets.map(q=>q.alpha),sheets[0].w,sheets[0].h)
- fig.createRenderer(c.width,c.height)
+ // Cubism packs 36 distinct masks on one buffer, or 32 per buffer with several.
+ // Overflow shares a single mask across the face, hair and clothes.
+ const masks=new Set(model.drawables.masks.filter(m=>m.length)
+  .map(m=>Array.from(m).sort((a,b)=>a-b).join(',')))
+ const maskBuffers=masks.size<=36?1:Math.ceil(masks.size/32)
+ fig.createRenderer(c.width,c.height,maskBuffers)
  const r=fig.getRenderer()
  r.setClippingMaskBufferSize(1024);r.startUp(gl)
  sheets.forEach((q,i)=>r.bindTexture(i,q.tex))
