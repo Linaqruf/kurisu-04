@@ -1,16 +1,16 @@
-# Kurisu 08 · Undertone
+# Kurisu 08 · Holly in Merlot
 
-A free, full-body **Makise Kurisu** fan model for **VTube Studio** and **Live2D Cubism**. This is the Kurisu from *A Little to the Left*, with three outfits and a blush you can control independently of her expression.
+A free, full-body **Makise Kurisu** fan model for **VTube Studio** and **Live2D Cubism**. The three outfits from *A Little to the Left* now have company. **Holly in Merlot** is the Christmas outfit from *Between Takes*.
 
-[**Visit the lab**](https://linaqruf.github.io/kurisu-04/) · [**Download all three outfits**](https://github.com/Linaqruf/kurisu-04/releases/download/kurisu-08-v1.0.0/Kurisu-08-Undertone.zip) · [Setup and controls](KURISU-08.md) · [Kurisu 04](KURISU-04.md)
+[**Meet Holly in the lab**](https://linaqruf.github.io/kurisu-04/?outfit=holly) · [**Download Holly**](https://github.com/Linaqruf/kurisu-04/releases/download/kurisu-08-v1.1.0/Kurisu-08-Holly.zip) · [All downloads](#downloads) · [Setup and controls](KURISU-08.md) · [Kurisu 04](KURISU-04.md)
 
-![Kurisu in the brown jacket, winking in the open lab coat and smiling in the buttoned coat.](assets/Kurisu-08.jpg)
+[![Kurisu in a merlot Christmas coat and holly-trimmed hat, waiting for your reply in the lab.](assets/Holly-in-Merlot.jpg)](https://linaqruf.github.io/kurisu-04/?outfit=holly)
 
 ## Promised Rinascimento
 
-Choose **04** for the original brown jacket or **08** for all three outfits. **Compare** plays both rigs side by side. Press **P** to pause on the same frame and **C** to see both full figures. **Download model** opens the selected release. In Compare, it opens 08.
+The [lab](https://linaqruf.github.io/kurisu-04/) starts with the classic brown jacket. Choose **08 → Outfits → Holly** and wish her a Merry Kurisumas. Try tapping her pom-pom. 🤭
 
-On **08**, choose **Outfits** and try the open lab coat. When she asks what you think of it, tell her she’s cute. 🤭
+Choose **04** for the original model or **08** for all four outfits. **Compare** plays both rigs side by side. Press **P** to pause on the same frame and **C** to see both full figures. **Download model** opens the release for the selected outfit. In Compare, it follows the 08 outfit.
 
 Open **34 motions** (**G**) to try every motion from 04 and 08 with English captions. Even a quick wink gets a line. For a little detail, switch to full view with **C** and pick **Just one photo** under *One More Take*. Watch her heel. Change outfits mid-motion to hold the pose, or press **R** to replay it in the new coat.
 
@@ -22,18 +22,24 @@ Use **W** for outfits, **K** for expressions and blush, **M** for scenes and **C
 
 ## Downloads
 
-For tracking, get the first ZIP. For editing, pick the outfit you want. Each editable ZIP includes its own layered PSD, Cubism project and fitted preview.
+For tracking, choose the VTube Studio ZIP for Holly, the original trio or both. You can install Holly alongside the others. For editing, pick an individual outfit.
 
 | Kurisu 08 | Download | Size |
 | --- | --- | ---: |
-| VTube Studio · all three models | [Models, motions and expressions](https://github.com/Linaqruf/kurisu-04/releases/download/kurisu-08-v1.0.0/Kurisu-08-Undertone.zip) | 160.7 MiB |
+| VTube Studio · Holly in Merlot | [Model, motions and expressions](https://github.com/Linaqruf/kurisu-04/releases/download/kurisu-08-v1.1.0/Kurisu-08-Holly.zip) | 68.9 MiB |
+| VTube Studio · Classic, Open and Buttoned | [Models, motions and expressions](https://github.com/Linaqruf/kurisu-04/releases/download/kurisu-08-v1.0.0/Kurisu-08-Undertone.zip) | 160.7 MiB |
+| Holly · Christmas coat | [Cubism project + separate layered PSD](https://github.com/Linaqruf/kurisu-04/releases/download/kurisu-08-v1.1.0/Kurisu-08-Holly-Editable.zip) | 98.7 MiB |
 | Classic · brown jacket | [Cubism project + PSD](https://github.com/Linaqruf/kurisu-04/releases/download/kurisu-08-v1.0.0/Kurisu-08-Classic-Editable.zip) | 84.7 MiB |
 | Open · lab coat | [Cubism project + PSD](https://github.com/Linaqruf/kurisu-04/releases/download/kurisu-08-v1.0.0/Kurisu-08-Open-Editable.zip) | 77.3 MiB |
 | Buttoned · lab coat | [Cubism project + PSD](https://github.com/Linaqruf/kurisu-04/releases/download/kurisu-08-v1.0.0/Kurisu-08-Buttoned-Editable.zip) | 73.6 MiB |
 
-[All release files](https://github.com/Linaqruf/kurisu-04/releases/tag/kurisu-08-v1.0.0) · [SHA-256 checksums](https://github.com/Linaqruf/kurisu-04/releases/download/kurisu-08-v1.0.0/SHA256SUMS.txt) · [Full-body lineup](assets/Kurisu-08-Outfits.jpg)
+[Holly release](https://github.com/Linaqruf/kurisu-04/releases/tag/kurisu-08-v1.1.0) · [Holly checksums](https://github.com/Linaqruf/kurisu-04/releases/download/kurisu-08-v1.1.0/SHA256SUMS.txt) · [Original trio](https://github.com/Linaqruf/kurisu-04/releases/tag/kurisu-08-v1.0.0) · [Trio checksums](https://github.com/Linaqruf/kurisu-04/releases/download/kurisu-08-v1.0.0/SHA256SUMS.txt)
 
-Extract the first ZIP and copy the outfit folders into VTube Studio’s **Live2DModels** folder. Pick one outfit to see Kurisu in full view. Scroll up and drag for a portrait. [Setup and upgrades](KURISU-08.md#start-in-vtube-studio) · Each model uses an 8192 × 8192 texture. The lab uses 4096 × 4096 textures.
+Extract the VTube Studio ZIP and copy the outfit folders into VTube Studio’s **Live2DModels** folder. Holly uses two 8192 × 8192 textures. The other outfits use one each. The lab uses 4096 × 4096 textures.
+
+**Editing Holly?** Open the self-contained .cmo3 and skip PSD relinking. Her layered painting and the fitted rig have different layer structures. [Editing notes](KURISU-08.md#edit-the-artwork)
+
+![Kurisu in the brown jacket, winking in the open lab coat and smiling in the buttoned coat.](assets/Kurisu-08.jpg)
 
 ## Controls
 

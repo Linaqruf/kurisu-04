@@ -1,5 +1,11 @@
 # Kurisu release history
 
+## [Kurisu 08 · Holly in Merlot](https://github.com/Linaqruf/kurisu-04/releases/tag/kurisu-08-v1.1.0)
+
+- The Christmas outfit from *Between Takes* has a separate VTube Studio download with all 34 motions. The sleeve tops follow the coat through shoulder turns, and the pom-pom has its own physics.
+- The editable download includes the fitted Cubism project and a separate layered PSD. [Skip PSD relinking for Holly](KURISU-08.md#edit-the-artwork).
+- [Open the lab in Holly](https://linaqruf.github.io/kurisu-04/?outfit=holly) or choose her from **Outfits**. Wish her a Merry Kurisumas, tap her pom-pom or compare her with 04. The download button follows the selected outfit.
+
 ## [Kurisu 08 · Undertone](https://github.com/Linaqruf/kurisu-04/releases/tag/kurisu-08-v1.0.0)
 
 - Three full-body models with eight screen buttons each and a separate blush control.

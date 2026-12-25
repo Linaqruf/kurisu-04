@@ -6,9 +6,9 @@
 <meta name="theme-color" content="#241521">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; script-src 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'">
-<meta name="description" content="Visit Kurisu in the lab. Compare Kurisu 04 and 08 side by side, try 34 motions and download the models.">
+<meta name="description" content="Visit Kurisu in the lab. Try four outfits including Holly in Merlot, compare Kurisu 04 and 08, and play 34 motions.">
 <meta property="og:title" content="Kurisu 08 · Promised Rinascimento">
-<meta property="og:description" content="Visit Kurisu in the lab. Compare Kurisu 04 and 08 side by side, try 34 motions and download the models.">
+<meta property="og:description" content="Visit Kurisu in the lab. Try four outfits including Holly in Merlot, compare Kurisu 04 and 08, and play 34 motions.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://linaqruf.github.io/kurisu-04/">
 <meta property="og:image" content="https://linaqruf.github.io/kurisu-04/kurisu-08.jpg">
@@ -288,11 +288,12 @@ main.full #roomWrap{filter:saturate(.82) brightness(.75) blur(4px)}
  #replies{width:100%;gap:6px}
  #replies button{flex:1;padding:5px 4px;font-size:13px}
 }
-#closet{width:min(450px,calc(100vw - 2 * var(--x)));padding:17px 22px 21px}
+#closet{width:min(568px,calc(100vw - 2 * var(--x)));padding:17px 22px 21px}
 #closet p{margin:16px 0 0;font-size:14px;color:#f3dccd}
-#looks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+#looks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
 #looks button{border-radius:10px;overflow:hidden;display:flex;flex-direction:column;gap:8px;font-size:14px;padding-bottom:9px;background:#fff7ec10;border:1px solid var(--line)}
 #looks img{width:100%;aspect-ratio:288/430}
+@media(max-width:460px) and (orientation:portrait){#looks{grid-template-columns:repeat(2,minmax(0,1fr))}#looks button{align-items:center}#looks img{height:min(21dvh,174px);object-fit:cover;object-position:top}}
 #looks button:hover,#looks button:focus-visible{border-color:var(--gold)}
 #looks button[aria-pressed=true],#films button[aria-pressed=true]{background:#ffdbad;color:#271820;border-color:#ffdbad;font-weight:600}
 #films,.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:10px 0 15px}
@@ -532,7 +533,7 @@ main.full #roomWrap{filter:saturate(.82) brightness(.75) blur(4px)}
 <button id="visit" title="Explore the lab (L)" aria-label="Explore the lab"><span class="eyebrow model-type">Explore the lab <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg></span><h1><svg viewBox="0 0 46 30" aria-hidden="true"><path d="M1 19h44M8 23h30M15 27h16M11 16a12 12 0 0 1 24 0M23 0v1M9 4l3 3M37 4l-3 3M3 12l4 1M43 12l-4 1"/></svg><span id="editionName">Kurisu 08</span></h1><span class="route">Promised Rinascimento</span></button>
 <div id="versions" role="group" aria-label="Choose a model">
 <button data-model="04" aria-label="Kurisu 04" aria-pressed="false" title="Original brown jacket">04</button>
-<button data-model="08" aria-label="Kurisu 08" aria-pressed="true" title="Three outfits and independent blush">08</button>
+<button data-model="08" aria-label="Kurisu 08" aria-pressed="true" title="Four outfits and independent blush">08</button>
 <button data-model="both" aria-pressed="false" title="Play both models in sync"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="4" width="16" height="12" rx="2"/><path d="M10 2v16"/></svg>Compare</button>
 </div>
 <div id="modelStatus" role="status" hidden></div>
@@ -592,7 +593,7 @@ main.full #roomWrap{filter:saturate(.82) brightness(.75) blur(4px)}
 <h2><span id="outfitTitle">Outfits</span><button class="exit" aria-label="Close">✕</button></h2>
 <div id="looks"></div>
 <p id="fitting" role="status">Pick a different outfit and see what she says.</p>
-<a class="repo" href="https://github.com/Linaqruf/kurisu-04#downloads" target="_blank" rel="noopener noreferrer">Get all three models on GitHub ↗</a>
+<a class="repo" href="https://github.com/Linaqruf/kurisu-04#downloads" target="_blank" rel="noopener noreferrer">Get all four outfits on GitHub ↗</a>
 </dialog>
 <dialog id="scenes" aria-label="Film moments"><h2>Film moments<button class="exit" aria-label="Close">✕</button></h2>
 <div id="films" role="group" aria-label="Choose film"><button aria-pressed="true">A Little to the Left</button><button aria-pressed="false">One More Take</button></div>
@@ -627,12 +628,12 @@ main.full #roomWrap{filter:saturate(.82) brightness(.75) blur(4px)}
 <p><b>Start on her hair</b> and sweep as far as you like. Lift to end the pat. Hold her cheek for a peek, tap her nose or touch either eye for a wink.</p>
 <p>In full view, gently tug a sleeve or <b>hold her hand</b> and move it a little.</p>
 <p><b>34 motions (G)</b> opens the library. Each selection has English captions. The short reactions have their own lab lines. Use ← and → to browse, R to replay and Esc to leave. Breathe loops until you leave or pick another motion.</p>
-<p><b>Outfits (W)</b> holds the pose while you change coats. <b>Film moments (M)</b> replays a scene in her current outfit.</p>
+<p><b>Outfits (W)</b> holds the pose while you change outfits. Choose Holly in Merlot and tap her pom-pom. <b>Film moments (M)</b> replays a scene in her current outfit.</p>
 <p><b>Try expressions (K)</b> for four readings, the wink test or a photo. Set blush by hand or choose Auto to follow her acting.</p>
 <button id="tour">Explore the lab ↗</button>
 <p>Press C to change view, H to hide controls, P to pause or Esc to return. Press 1–8 for the captioned performances. Second Take has its own lines. Choose Film retake in the 08 library for the ending of <i>A Little to the Left</i>.</p>
 <p>Use L for the lab, F for the fan, T for PhoneWave or D for a glance at the phone.</p>
-<p><a class="repo" href="https://github.com/Linaqruf/kurisu-04#downloads" target="_blank" rel="noopener noreferrer">Get all three models on GitHub ↗</a><br><a href="04.html">Visit the original Kurisu 04 lab</a></p>
+<p><a class="repo" href="https://github.com/Linaqruf/kurisu-04#downloads" target="_blank" rel="noopener noreferrer">Get all four outfits on GitHub ↗</a><br><a href="04.html">Visit the original Kurisu 04 lab</a></p>
 <div class="credit">Kurisu 08 by @linaqruf_ × Astra<br>Unofficial STEINS;GATE fan model<br>Live2D Cubism · No camera or mic needed</div>
 <details><summary>Credits and terms</summary><pre>Live2D Cubism Core © Live2D Inc.
 
@@ -15489,7 +15490,7 @@ function create(model,alpha,w,h){
     const u=(dx*cy-dy*cx)/det,v=(bx*dy-by*dx)/det,t=1-u-v
     if(u<-.00001||v<-.00001||t<-.00001)continue
     let tx=Math.floor(w*(t*uv[a]+u*uv[b]+v*uv[c])),ty=Math.floor(h*(1-t*uv[a+1]-u*uv[b+1]-v*uv[c+1]))
-    if((alpha[tx+ty*w]||0)*d.opacities[i]<35)return false
+    if((alpha[d.textureIndices[i]][tx+ty*w]||0)*d.opacities[i]<35)return false
     if(!mask&&d.masks[i].length){
       const inside=d.masks[i].some(m=>texel(m,x,y,true))
       if(inside===!!(d.constantFlags[i]&8))return false
@@ -15505,7 +15506,10 @@ function create(model,alpha,w,h){
    if(!texel(q.i,x,y))continue
    const id=q.id,base=id.replace(/_[LR]$/,''),side=/_L$/.test(id)?1:/_R$/.test(id)?-1:X>0?1:-1
    let zone
-   if(/^(Thumb|Index|Middle|Ring|Little|Palm|Wrist_skin)$/.test(base))zone='hand'
+   if(/^(Pompom|Holly_leaves|Holly_berries|Twine|Velvet_drop)$/.test(base))zone='pom'
+   else if(/^(Merlot_cap|Brim|Brim_shadow)$/.test(base))zone='crown'
+   else if(/^(Velvet_sleeve|Elbow_pleats|Fur_cuff)$/.test(base))zone='sleeve'
+   else if(/^(Thumb|Index|Middle|Ring|Little|Palm|Wrist_skin)$/.test(base))zone='hand'
    else if(/^(Jacket|Tuck|Shirtsleeve|Sleeve|Buckle|Cuff|Wrist_cuff|Arm_seam|Rolled|Rib_light|Coat|Band|Inner_coat|Shoulder_crease|Lower_sheen|Metal_glint|Hem_)/.test(base))zone='sleeve'
    else if(/^(Silk_tail|Silk_flash|Red_knot|Knot|Tie_|Under_|Fastener|Stud|Point)/.test(base))zone='tie'
    else if(/^(Boot|Leather|Outsole|Toe|Shaft|Zip|Outer_flap|Inner_flap|Thigh|Shin|Hose|Knee|Patella)/.test(base))zone='step'
@@ -16115,7 +16119,7 @@ function visitStory(random=Math.random,now=()=>performance.now()){
    get photos(){return photos}}
 }
 if(typeof module==='object')module.exports={waveDetector,visitStory}
-</script><script>const pack={"assets":[{"look":"Classic","m":"08/Classic-8e3e18fad98a.bin","t":"08/Classic-ec8698428fd3.png","thumb":"08/Classic-3fc249f2ad94.jpg"},{"look":"Open","m":"08/Open-d91e54f67dd3.bin","t":"08/Open-5caf2ed5eb51.png","thumb":"08/Open-d376ba8a1613.jpg"},{"look":"Buttoned","m":"08/Buttoned-81e92643c04c.bin","t":"08/Buttoned-7a961a767302.png","thumb":"08/Buttoned-c335bbbc3db6.jpg"}],"a":"08/motion-c4923697ae7f.bin","original":{"look":"04","m":"08/Original-0572421cb0c5.bin","t":"08/Original-69212adf5a5b.png","physics":{"Version":3,"Meta":{"PhysicsSettingCount":15,"TotalInputCount":104,"TotalOutputCount":15,"VertexCount":34,"Fps":30,"EffectiveForces":{"Gravity":{"X":0,"Y":-1},"Wind":{"X":0,"Y":0}},"PhysicsDictionary":[{"Id":"PhysicsSetting1","Name":"Fringe"},{"Id":"PhysicsSetting2","Name":"Cheek strands"},{"Id":"PhysicsSetting3","Name":"Back lengths"},{"Id":"PhysicsSetting4","Name":"Over the shoulder"},{"Id":"PhysicsSetting5","Name":"Trailing ends"},{"Id":"PhysicsSetting6","Name":"Fine strands"},{"Id":"PhysicsSetting7","Name":"Necktie"},{"Id":"PhysicsSetting8","Name":"Rolled sleeves"},{"Id":"PhysicsSetting9","Name":"Jacket drape"},{"Id":"PhysicsSetting10","Name":"Collar tips"},{"Id":"PhysicsSetting11","Name":"Moving reflections"},{"Id":"PhysicsSetting12","Name":"Wrist recovery"},{"Id":"PhysicsSetting13","Name":"Coat return"},{"Id":"PhysicsSetting14","Name":"Suspended pulls"},{"Id":"PhysicsSetting15","Name":"Boot edges"}]},"PhysicsSettings":[{"Id":"PhysicsSetting1","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":62,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":25,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":13,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":78,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":22,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamHairFront"},"VertexIndex":1,"Scale":1.68,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":3.5},"Mobility":0.78,"Delay":0.9,"Acceleration":1.92,"Radius":3.5}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting2","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":57,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":34,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":9,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":73,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":27,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamHairSide"},"VertexIndex":1,"Scale":1.78,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":5.6},"Mobility":0.83,"Delay":0.83,"Acceleration":1.63,"Radius":5.6}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting3","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":48,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":43,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":9,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":65,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":35,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamHairBack"},"VertexIndex":1,"Scale":1.61,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":8.4},"Mobility":0.81,"Delay":0.81,"Acceleration":1.33,"Radius":8.4}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting4","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":49,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":37,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":8,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamShoulderL"},"Weight":6,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":72,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":28,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamHairCurl"},"VertexIndex":1,"Scale":1.52,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":6.5},"Mobility":0.81,"Delay":0.75,"Acceleration":1.62,"Radius":6.5}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting5","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":49,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":37,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":8,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamShoulderL"},"Weight":6,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":72,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":28,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamHairTip"},"VertexIndex":2,"Scale":1.8,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":6.5},"Mobility":0.81,"Delay":0.75,"Acceleration":1.62,"Radius":6.5},{"Position":{"X":0,"Y":11.2},"Mobility":0.78,"Delay":0.75,"Acceleration":1.47,"Radius":4.7}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting6","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":48,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":43,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":9,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":65,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":35,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamBreeze"},"VertexIndex":2,"Scale":1.34,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":8.4},"Mobility":0.81,"Delay":0.81,"Acceleration":1.33,"Radius":8.4},{"Position":{"X":0,"Y":12.5},"Mobility":0.76,"Delay":0.75,"Acceleration":1.54,"Radius":4.1}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting7","Input":[{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":50,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":9,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Weight":32,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHunch"},"Weight":6,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBreath"},"Weight":3,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Type":"Angle","Weight":63,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Type":"Angle","Weight":17,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Type":"Angle","Weight":20,"Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamTie"},"VertexIndex":1,"Scale":1.99,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":7.4},"Mobility":0.78,"Delay":0.78,"Acceleration":1.53,"Radius":7.4}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting8","Input":[{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":25,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Weight":14,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamReachL"},"Weight":24,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamReachR"},"Weight":24,"Type":"X","Reflect":true},{"Source":{"Target":"Parameter","Id":"ParamHunch"},"Weight":8,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBreath"},"Weight":5,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Type":"Angle","Weight":50,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamShoulderR"},"Type":"Angle","Weight":25,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamShoulderL"},"Type":"Angle","Weight":25,"Reflect":true}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamCuff"},"VertexIndex":1,"Scale":1.59,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":4.7},"Mobility":0.73,"Delay":0.77,"Acceleration":1.8,"Radius":4.7}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting9","Input":[{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":34,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Weight":44,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleY"},"Weight":10,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHunch"},"Weight":8,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBreath"},"Weight":4,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Type":"Angle","Weight":56,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Type":"Angle","Weight":44,"Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamHem"},"VertexIndex":1,"Scale":1.79,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":7.1},"Mobility":0.74,"Delay":0.81,"Acceleration":1.64,"Radius":7.1}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting10","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":14,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":22,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":27,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHunch"},"Weight":17,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBreath"},"Weight":13,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamShoulderL"},"Weight":3.5,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamShoulderR"},"Weight":3.5,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":42,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":58,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamCollar"},"VertexIndex":1,"Scale":1.04,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":3.2},"Mobility":0.69,"Delay":0.78,"Acceleration":2.19,"Radius":3.2}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting11","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":73,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":15,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":12,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":78,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":22,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamLight"},"VertexIndex":1,"Scale":1.09,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":3.1},"Mobility":0.75,"Delay":0.82,"Acceleration":2.02,"Radius":3.1}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting12","Input":[{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Type":"X","Weight":12,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Type":"X","Weight":12,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamReachL"},"Type":"X","Weight":24,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamReachR"},"Type":"X","Weight":24,"Reflect":true},{"Source":{"Target":"Parameter","Id":"ParamWristL"},"Type":"X","Weight":14,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWristR"},"Type":"X","Weight":14,"Reflect":true},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Type":"Angle","Weight":42,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWristL"},"Type":"Angle","Weight":29,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWristR"},"Type":"Angle","Weight":29,"Reflect":true}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamEase"},"VertexIndex":2,"Scale":1.6,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":4.7},"Mobility":0.73,"Delay":0.77,"Acceleration":1.8,"Radius":4.7},{"Position":{"X":0,"Y":8.9},"Mobility":0.74,"Delay":0.73,"Acceleration":1.56,"Radius":4.2}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting13","Input":[{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":34,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Weight":44,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleY"},"Weight":10,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHunch"},"Weight":8,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBreath"},"Weight":4,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Type":"Angle","Weight":56,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Type":"Angle","Weight":44,"Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamDrape"},"VertexIndex":2,"Scale":2.22,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":7.1},"Mobility":0.74,"Delay":0.81,"Acceleration":1.64,"Radius":7.1},{"Position":{"X":0,"Y":12.9},"Mobility":0.78,"Delay":0.7,"Acceleration":1.29,"Radius":5.8}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting14","Input":[{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Type":"X","Weight":25,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamKneeL"},"Type":"X","Weight":18,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamKneeR"},"Type":"X","Weight":18,"Reflect":true},{"Source":{"Target":"Parameter","Id":"ParamHeelL"},"Type":"X","Weight":19.5,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHeelR"},"Type":"X","Weight":19.5,"Reflect":true},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Type":"Angle","Weight":34,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamKneeL"},"Type":"Angle","Weight":17,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamKneeR"},"Type":"Angle","Weight":17,"Reflect":true},{"Source":{"Target":"Parameter","Id":"ParamHeelL"},"Type":"Angle","Weight":16,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHeelR"},"Type":"Angle","Weight":16,"Reflect":true}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamZip"},"VertexIndex":1,"Scale":1.7,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":3.8},"Mobility":0.76,"Delay":0.84,"Acceleration":1.81,"Radius":3.8}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting15","Input":[{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Type":"X","Weight":16,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamKneeL"},"Type":"X","Weight":19,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamKneeR"},"Type":"X","Weight":19,"Reflect":true},{"Source":{"Target":"Parameter","Id":"ParamHeelL"},"Type":"X","Weight":23,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHeelR"},"Type":"X","Weight":23,"Reflect":true},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Type":"Angle","Weight":24,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHeelL"},"Type":"Angle","Weight":38,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHeelR"},"Type":"Angle","Weight":38,"Reflect":true}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamFlutter"},"VertexIndex":1,"Scale":1.23,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":4.9},"Mobility":0.69,"Delay":0.88,"Acceleration":1.52,"Radius":4.9}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}}]}},"rooms":[["rooms/Morning-lane.jpg","rooms/Morning-lab.png"],["rooms/Afternoon-lane.jpg","rooms/Afternoon-lab.png"],["rooms/Sunset-lane.jpg","rooms/Sunset-lab.png"],["rooms/Night-lane.jpg","rooms/Night-lab.png"]]};</script><script>(async()=>{
+</script><script>const pack={"assets":[{"look":"Classic","m":"08/Classic-8e3e18fad98a.bin","t":"08/Classic-ec8698428fd3.png","thumb":"08/Classic-3fc249f2ad94.jpg"},{"look":"Open","m":"08/Open-d91e54f67dd3.bin","t":"08/Open-5caf2ed5eb51.png","thumb":"08/Open-d376ba8a1613.jpg"},{"look":"Buttoned","m":"08/Buttoned-81e92643c04c.bin","t":"08/Buttoned-7a961a767302.png","thumb":"08/Buttoned-c335bbbc3db6.jpg"},{"look":"Holly","m":"08/Holly-a116a1cac376.bin","t":"08/Buttoned-7a961a767302.png","coat":"08/Holly-3b133dd4366f.png","thumb":"08/Holly-4a6ef8d1fcae.jpg","swing":{"Id":"PhysicsSetting16","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":62,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":25,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":13,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":78,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":22,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamHollySwing"},"VertexIndex":1,"Scale":2.75,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":9.6},"Mobility":0.81,"Delay":0.87,"Acceleration":1.52,"Radius":9.6}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},"meta":{"PhysicsSettingCount":16,"TotalInputCount":109,"TotalOutputCount":16,"VertexCount":36,"Fps":30,"EffectiveForces":{"Gravity":{"X":0,"Y":-1},"Wind":{"X":0,"Y":0}},"PhysicsDictionary":[{"Id":"PhysicsSetting1","Name":"Fringe"},{"Id":"PhysicsSetting2","Name":"Cheek strands"},{"Id":"PhysicsSetting3","Name":"Back lengths"},{"Id":"PhysicsSetting4","Name":"Over the shoulder"},{"Id":"PhysicsSetting5","Name":"Trailing ends"},{"Id":"PhysicsSetting6","Name":"Fine strands"},{"Id":"PhysicsSetting7","Name":"Necktie"},{"Id":"PhysicsSetting8","Name":"Rolled sleeves"},{"Id":"PhysicsSetting9","Name":"Jacket drape"},{"Id":"PhysicsSetting10","Name":"Collar tips"},{"Id":"PhysicsSetting11","Name":"Moving reflections"},{"Id":"PhysicsSetting12","Name":"Wrist recovery"},{"Id":"PhysicsSetting13","Name":"Coat return"},{"Id":"PhysicsSetting14","Name":"Suspended pulls"},{"Id":"PhysicsSetting15","Name":"Boot edges"},{"Id":"PhysicsSetting16","Name":"Holly - hanging pom"}]}}],"a":"08/motion-c4923697ae7f.bin","original":{"look":"04","m":"08/Original-0572421cb0c5.bin","t":"08/Original-69212adf5a5b.png","physics":{"Version":3,"Meta":{"PhysicsSettingCount":15,"TotalInputCount":104,"TotalOutputCount":15,"VertexCount":34,"Fps":30,"EffectiveForces":{"Gravity":{"X":0,"Y":-1},"Wind":{"X":0,"Y":0}},"PhysicsDictionary":[{"Id":"PhysicsSetting1","Name":"Fringe"},{"Id":"PhysicsSetting2","Name":"Cheek strands"},{"Id":"PhysicsSetting3","Name":"Back lengths"},{"Id":"PhysicsSetting4","Name":"Over the shoulder"},{"Id":"PhysicsSetting5","Name":"Trailing ends"},{"Id":"PhysicsSetting6","Name":"Fine strands"},{"Id":"PhysicsSetting7","Name":"Necktie"},{"Id":"PhysicsSetting8","Name":"Rolled sleeves"},{"Id":"PhysicsSetting9","Name":"Jacket drape"},{"Id":"PhysicsSetting10","Name":"Collar tips"},{"Id":"PhysicsSetting11","Name":"Moving reflections"},{"Id":"PhysicsSetting12","Name":"Wrist recovery"},{"Id":"PhysicsSetting13","Name":"Coat return"},{"Id":"PhysicsSetting14","Name":"Suspended pulls"},{"Id":"PhysicsSetting15","Name":"Boot edges"}]},"PhysicsSettings":[{"Id":"PhysicsSetting1","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":62,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":25,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":13,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":78,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":22,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamHairFront"},"VertexIndex":1,"Scale":1.68,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":3.5},"Mobility":0.78,"Delay":0.9,"Acceleration":1.92,"Radius":3.5}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting2","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":57,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":34,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":9,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":73,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":27,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamHairSide"},"VertexIndex":1,"Scale":1.78,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":5.6},"Mobility":0.83,"Delay":0.83,"Acceleration":1.63,"Radius":5.6}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting3","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":48,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":43,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":9,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":65,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":35,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamHairBack"},"VertexIndex":1,"Scale":1.61,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":8.4},"Mobility":0.81,"Delay":0.81,"Acceleration":1.33,"Radius":8.4}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting4","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":49,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":37,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":8,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamShoulderL"},"Weight":6,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":72,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":28,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamHairCurl"},"VertexIndex":1,"Scale":1.52,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":6.5},"Mobility":0.81,"Delay":0.75,"Acceleration":1.62,"Radius":6.5}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting5","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":49,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":37,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":8,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamShoulderL"},"Weight":6,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":72,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":28,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamHairTip"},"VertexIndex":2,"Scale":1.8,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":6.5},"Mobility":0.81,"Delay":0.75,"Acceleration":1.62,"Radius":6.5},{"Position":{"X":0,"Y":11.2},"Mobility":0.78,"Delay":0.75,"Acceleration":1.47,"Radius":4.7}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting6","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":48,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":43,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":9,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":65,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":35,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamBreeze"},"VertexIndex":2,"Scale":1.34,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":8.4},"Mobility":0.81,"Delay":0.81,"Acceleration":1.33,"Radius":8.4},{"Position":{"X":0,"Y":12.5},"Mobility":0.76,"Delay":0.75,"Acceleration":1.54,"Radius":4.1}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting7","Input":[{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":50,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":9,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Weight":32,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHunch"},"Weight":6,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBreath"},"Weight":3,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Type":"Angle","Weight":63,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Type":"Angle","Weight":17,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Type":"Angle","Weight":20,"Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamTie"},"VertexIndex":1,"Scale":1.99,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":7.4},"Mobility":0.78,"Delay":0.78,"Acceleration":1.53,"Radius":7.4}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting8","Input":[{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":25,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Weight":14,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamReachL"},"Weight":24,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamReachR"},"Weight":24,"Type":"X","Reflect":true},{"Source":{"Target":"Parameter","Id":"ParamHunch"},"Weight":8,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBreath"},"Weight":5,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Type":"Angle","Weight":50,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamShoulderR"},"Type":"Angle","Weight":25,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamShoulderL"},"Type":"Angle","Weight":25,"Reflect":true}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamCuff"},"VertexIndex":1,"Scale":1.59,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":4.7},"Mobility":0.73,"Delay":0.77,"Acceleration":1.8,"Radius":4.7}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting9","Input":[{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":34,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Weight":44,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleY"},"Weight":10,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHunch"},"Weight":8,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBreath"},"Weight":4,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Type":"Angle","Weight":56,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Type":"Angle","Weight":44,"Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamHem"},"VertexIndex":1,"Scale":1.79,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":7.1},"Mobility":0.74,"Delay":0.81,"Acceleration":1.64,"Radius":7.1}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting10","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":14,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":22,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":27,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHunch"},"Weight":17,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBreath"},"Weight":13,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamShoulderL"},"Weight":3.5,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamShoulderR"},"Weight":3.5,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":42,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":58,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamCollar"},"VertexIndex":1,"Scale":1.04,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":3.2},"Mobility":0.69,"Delay":0.78,"Acceleration":2.19,"Radius":3.2}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting11","Input":[{"Source":{"Target":"Parameter","Id":"ParamAngleX"},"Weight":73,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":15,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleY"},"Weight":12,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamAngleZ"},"Weight":78,"Type":"Angle","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Weight":22,"Type":"Angle","Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamLight"},"VertexIndex":1,"Scale":1.09,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":3.1},"Mobility":0.75,"Delay":0.82,"Acceleration":2.02,"Radius":3.1}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting12","Input":[{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Type":"X","Weight":12,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Type":"X","Weight":12,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamReachL"},"Type":"X","Weight":24,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamReachR"},"Type":"X","Weight":24,"Reflect":true},{"Source":{"Target":"Parameter","Id":"ParamWristL"},"Type":"X","Weight":14,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWristR"},"Type":"X","Weight":14,"Reflect":true},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Type":"Angle","Weight":42,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWristL"},"Type":"Angle","Weight":29,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWristR"},"Type":"Angle","Weight":29,"Reflect":true}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamEase"},"VertexIndex":2,"Scale":1.6,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":4.7},"Mobility":0.73,"Delay":0.77,"Acceleration":1.8,"Radius":4.7},{"Position":{"X":0,"Y":8.9},"Mobility":0.74,"Delay":0.73,"Acceleration":1.56,"Radius":4.2}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting13","Input":[{"Source":{"Target":"Parameter","Id":"ParamBodyAngleX"},"Weight":34,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Weight":44,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleY"},"Weight":10,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHunch"},"Weight":8,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBreath"},"Weight":4,"Type":"X","Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamBodyAngleZ"},"Type":"Angle","Weight":56,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Type":"Angle","Weight":44,"Reflect":false}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamDrape"},"VertexIndex":2,"Scale":2.22,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":7.1},"Mobility":0.74,"Delay":0.81,"Acceleration":1.64,"Radius":7.1},{"Position":{"X":0,"Y":12.9},"Mobility":0.78,"Delay":0.7,"Acceleration":1.29,"Radius":5.8}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting14","Input":[{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Type":"X","Weight":25,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamKneeL"},"Type":"X","Weight":18,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamKneeR"},"Type":"X","Weight":18,"Reflect":true},{"Source":{"Target":"Parameter","Id":"ParamHeelL"},"Type":"X","Weight":19.5,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHeelR"},"Type":"X","Weight":19.5,"Reflect":true},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Type":"Angle","Weight":34,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamKneeL"},"Type":"Angle","Weight":17,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamKneeR"},"Type":"Angle","Weight":17,"Reflect":true},{"Source":{"Target":"Parameter","Id":"ParamHeelL"},"Type":"Angle","Weight":16,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHeelR"},"Type":"Angle","Weight":16,"Reflect":true}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamZip"},"VertexIndex":1,"Scale":1.7,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":3.8},"Mobility":0.76,"Delay":0.84,"Acceleration":1.81,"Radius":3.8}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}},{"Id":"PhysicsSetting15","Input":[{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Type":"X","Weight":16,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamKneeL"},"Type":"X","Weight":19,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamKneeR"},"Type":"X","Weight":19,"Reflect":true},{"Source":{"Target":"Parameter","Id":"ParamHeelL"},"Type":"X","Weight":23,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHeelR"},"Type":"X","Weight":23,"Reflect":true},{"Source":{"Target":"Parameter","Id":"ParamWeight"},"Type":"Angle","Weight":24,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHeelL"},"Type":"Angle","Weight":38,"Reflect":false},{"Source":{"Target":"Parameter","Id":"ParamHeelR"},"Type":"Angle","Weight":38,"Reflect":true}],"Output":[{"Destination":{"Target":"Parameter","Id":"ParamFlutter"},"VertexIndex":1,"Scale":1.23,"Weight":100,"Type":"Angle","Reflect":false}],"Vertices":[{"Position":{"X":0,"Y":0},"Mobility":1,"Delay":1,"Acceleration":1,"Radius":0},{"Position":{"X":0,"Y":4.9},"Mobility":0.69,"Delay":0.88,"Acceleration":1.52,"Radius":4.9}],"Normalization":{"Position":{"Minimum":-10,"Default":0,"Maximum":10},"Angle":{"Minimum":-10,"Default":0,"Maximum":10}}}]}},"rooms":[["rooms/Morning-lane.jpg","rooms/Morning-lab.png"],["rooms/Afternoon-lane.jpg","rooms/Afternoon-lab.png"],["rooms/Sunset-lane.jpg","rooms/Sunset-lab.png"],["rooms/Night-lane.jpg","rooms/Night-lab.png"]]};</script><script>(async()=>{
 'use strict'
 const $=id=>document.getElementById(id),lab=$('lab'),c=$('figure'),surface=$('surface')
 const {init,Figure,CubismMatrix44,CubismShaderManager_WebGL}=EchoSDK
@@ -16170,42 +16174,60 @@ fit();init()
 const json=await inflate(pack.a)
 pack.a=null
 const data=JSON.parse(new TextDecoder().decode(json))
-async function prepare(slot){
-const [moc,atlas]=await Promise.all([inflate(slot.m),asset(slot.t)])
-const fig=new Figure()
-fig.loadModel(moc,false)
-if(slot===pack.assets[0]||slot===pack.original){
- const ph=new TextEncoder().encode(JSON.stringify(slot.physics||data.physics))
- fig.loadPhysics(ph.buffer,ph.length)
-}
-const model=fig.m.getModel(),ids=model.parameters.ids.map(v=>v.slice(5))
-if(slot===pack.original){
- if(ids.length!==66||model.drawables.ids.length!==280||!ids.every((key,i)=>key===actors[0].ids[i]))throw Error('Unexpected 04 rig')
-}else if(ids.length!==67||ids.at(-1)!=='Blush'||model.drawables.ids.length!==(slot.look==='Buttoned'?280:282))throw Error('Unexpected model data for '+slot.look)
-const bmp=await createImageBitmap(atlas,{premultiplyAlpha:'premultiply',colorSpaceConversion:'none'})
-const tex=gl.createTexture()
-gl.bindTexture(gl.TEXTURE_2D,tex)
-gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR)
-gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR)
-gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE)
-gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE)
-gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,bmp)
-gl.generateMipmap(gl.TEXTURE_2D);gl.bindTexture(gl.TEXTURE_2D,null)
-const pick=(()=>{
- const el=document.createElement('canvas'),w=el.width=bmp.width/2,h=el.height=bmp.height/2,ctx=el.getContext('2d',{willReadFrequently:true})
+const pages=new Map()
+async function loadPage(url){
+ const atlas=await asset(url)
+ const bmp=await createImageBitmap(atlas,{premultiplyAlpha:'premultiply',colorSpaceConversion:'none'})
+ const tex=gl.createTexture()
+ gl.bindTexture(gl.TEXTURE_2D,tex)
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR)
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR)
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE)
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE)
+ gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,bmp)
+ gl.generateMipmap(gl.TEXTURE_2D);gl.bindTexture(gl.TEXTURE_2D,null)
+ const el=document.createElement('canvas'),w=el.width=bmp.width/2,h=el.height=bmp.height/2
+ const ctx=el.getContext('2d',{willReadFrequently:true})
  ctx.drawImage(bmp,0,0,w,h)
+ bmp.close()
  const raw=ctx.getImageData(0,0,w,h).data,alpha=new Uint8Array(w*h)
  for(let i=0;i<alpha.length;i++)alpha[i]=raw[i*4+3]
  el.width=el.height=1
- return afterPick.create(model,alpha,w,h)
-})()
-bmp.close()
-fig.createRenderer(c.width,c.height)
-const r=fig.getRenderer()
-r.setClippingMaskBufferSize(1024);r.startUp(gl);r.bindTexture(0,tex);r.setIsPremultipliedAlpha(true)
-if(slot===pack.assets[0])r.loadShaders()
-slot.m=slot.t=null
-return {fig,r,model,pick,ids,look:slot.look}
+ return {tex,alpha,w,h}
+}
+function atlasPage(url){
+ if(!pages.has(url))pages.set(url,loadPage(url).catch(e=>{pages.delete(url);throw e}))
+ return pages.get(url)
+}
+async function prepare(slot){
+ const textures=slot.coat?[slot.t,slot.coat]:[slot.t]
+ const [moc,...sheets]=await Promise.all([inflate(slot.m),...textures.map(atlasPage)])
+ const fig=new Figure()
+ fig.loadModel(moc,false)
+ if(slot===pack.assets[0]||slot===pack.original||slot.swing){
+  const physics=slot.swing?{...data.physics,Meta:slot.meta,PhysicsSettings:[...data.physics.PhysicsSettings,slot.swing]}:slot.physics||data.physics
+  const ph=new TextEncoder().encode(JSON.stringify(physics))
+  fig.loadPhysics(ph.buffer,ph.length)
+ }
+ const model=fig.m.getModel(),ids=model.parameters.ids.map(v=>v.slice(5))
+ const count=slot===pack.original?66:slot.swing?68:67
+ const parts=slot.swing?309:slot===pack.original||slot.look==='Buttoned'?280:282
+ if(ids.length!==count||model.drawables.ids.length!==parts||
+    (count>=67&&ids[66]!=='Blush')||(slot.swing&&ids[67]!=='HollySwing')||
+    (slot!==pack.assets[0]&&!ids.slice(0,Math.min(67,count)).every((k,i)=>k===actors[0].ids[i])))
+   throw Error('Unexpected model data for '+slot.look)
+ const pick=afterPick.create(model,sheets.map(q=>q.alpha),sheets[0].w,sheets[0].h)
+ fig.createRenderer(c.width,c.height)
+ const r=fig.getRenderer()
+ r.setClippingMaskBufferSize(1024);r.startUp(gl)
+ sheets.forEach((q,i)=>r.bindTexture(i,q.tex))
+ r.setIsPremultipliedAlpha(true)
+ if(slot===pack.assets[0])r.loadShaders()
+ // Keep eyes and feet registered in the original 08 coordinates. The hat
+ // adds 550 pixels above the old canvas and uses the tracking export scale.
+ const unit=slot.swing?model.canvasinfo.PixelsPerUnit/5:832
+ const origin=slot.swing?980-(model.canvasinfo.CanvasOriginY-4900)/5:980
+ return {fig,r,model,pick,ids,unit,origin,look:slot.look}
 }
 const actors=[],pending=[]
 actors.push(await prepare(pack.assets[0]))
@@ -16217,11 +16239,11 @@ async function wardrobeActor(i){
  pending[i]??=prepare(pack.assets[i])
  try{
   const actor=await pending[i]
-  if(actor.ids.join()!==ids.join())throw Error('Outfit parameter mismatch')
   return actors[i]=actor
  }finally{pending[i]=null}
 }
 const solver=fig.phys
+let resetPhysics=false
 const shaders=CubismShaderManager_WebGL.getInstance().getShader(gl)
 for(let n=0;n<250&&!shaders._isShaderLoaded;n++)await wait(10)
 if(!shaders._isShaderLoaded)throw Error('The renderer did not finish loading.')
@@ -16491,9 +16513,16 @@ function cue(n,preview=false,reading=data.readings[n]){
  if(paused)freeze(false)
  focusUntil=0;say("");director.play(n,false,preview,reading)
 }
-const looks=['Classic','Open coat','Buttoned']
+const looks=['Classic','Open coat','Buttoned','Holly']
 const download=$('download'),newRelease=download.getAttribute('href')
 const versions=[...$('versions').children],status=$('modelStatus')
+function syncDownload(){
+ const classic=edition==='04',holly=!classic&&actors[current].look==='Holly'
+ download.href=classic?download.dataset.original:holly?'https://github.com/Linaqruf/kurisu-04/releases/tag/kurisu-08-v1.1.0':newRelease
+ download.title=classic?'Kurisu 04 · Original files on GitHub':holly?'Kurisu 08 · Holly in Merlot':'Kurisu 08 · Classic, Open and Buttoned'
+ download.querySelector('.long').textContent=edition==='both'?' 08':' model'
+ download.setAttribute('aria-label','Download model · '+download.title)
+}
 function fittingName(){
  return edition==='04'?'Kurisu 04':edition==='both'?'04 + 08 · '+looks[current]:looks[current]
 }
@@ -16540,10 +16569,7 @@ async function chooseVersion(next){
  }
  $('wearing').textContent=fittingName()
  for(const b of versions)b.setAttribute('aria-pressed',String(b.dataset.model===next))
- download.setAttribute('href',only04?download.dataset.original:newRelease)
- download.title=only04?'Kurisu 04 · Original files on GitHub':'Kurisu 08 · All three outfits'
- download.querySelector('.long').textContent=pair?' 08':' model'
- download.setAttribute('aria-label','Download model · Kurisu '+(only04?'04':'08'))
+ syncDownload()
  if(next!=='04')fig.m.update()
  if(next!=='08')original.fig.m.update()
  box.w=0;dirty=true
@@ -16558,7 +16584,10 @@ const fittings=[
   ['Professor Makise.',9,'…Say that again. For the record.']],
  ['buttons','There. Who’s the assistant now?',
   ['I’ll get the coffee.',15,'Good. Mine’s the one with the chipped handle.'],
-  ['Still you.',11,'I walked right into that one, didn’t I?']]
+  ['Still you.',11,'I walked right into that one, didn’t I?']],
+ ['lapels','I only agreed to the hat, you know.',
+  ['Merry Kurisumas!',13,'…How long have you been waiting to say that?'],
+  ['The coat suits you.',10,'…Then I’ll keep it on a little longer.']]
 ]
 function offer(label,options){
  replies.setAttribute('aria-label',label)
@@ -16584,22 +16613,32 @@ function fitting(i){
 }
 function comparing(){return selection>=0||paused||film||director.comparing||clean}
 let fittingRequest=0
-async function selectLook(i){
+async function selectLook(i,initial=false){
  const request=++fittingRequest
  const react=i!==current&&!comparing()
  const replay=i!==current&&selection>=0&&!paused&&director.progress===null
  if(i!==current){
    let next
-   if(!actors[i])$('fitting').textContent='Getting her lab coat ready…'
+   if(!actors[i])$('fitting').textContent=i===3?'Getting Holly in Merlot ready…':'Getting her outfit ready…'
    try{next=await wardrobeActor(i)}
    catch(e){
-    if(request===fittingRequest)$('fitting').textContent='Couldn’t load this outfit. Please try again.'
+    if(request===fittingRequest){
+      $('fitting').textContent='Couldn’t load this outfit. Please try again.'
+      if(initial){status.textContent='Couldn’t load Holly. Choose Outfits to retry.';status.hidden=false}
+    }
     console.error(e);return
    }
-   if(!closet.open||request!==fittingRequest)return
-   next.model.parameters.values.set(model.parameters.values)
+   if((!initial&&!closet.open)||request!==fittingRequest)return
+   // Preserve the shared pose exactly, including while the lab is paused.
+   const values=next.model.parameters.values
+   values.set(model.parameters.values.subarray(0,67))
+   resetPhysics=next.ids.length!==ids.length
+   if(values.length>67)values[67]=0
    ;({fig,r,model,pick,ids}=next)
    current=i
+   status.hidden=true
+   syncDownload()
+   $('wearing').textContent=fittingName()
    fig.m.update()
    dirty=true
  }
@@ -16898,8 +16937,8 @@ function centers(){
 }
 function centerAt(x){return edition==='both'?.5+(x<.5?-view.gap:view.gap):view.cx}
 function target(p){
- const hit=edition==='04'||(edition==='both'&&p.x<.5)?original.pick:pick
- return hit((p.x-centerAt(p.x))*view.aspect*view.h/832,(980-(p.y-view.offset)*view.h)/832)
+ const a=edition==='04'||(edition==='both'&&p.x<.5)?original:actors[current]
+ return a.pick((p.x-centerAt(p.x))*view.aspect*view.h/a.unit,(a.origin-(p.y-view.offset)*view.h)/a.unit)
 }
 function guideEyes(p){
  lookX=p.x-.5;lookY=p.y-.5
@@ -16930,6 +16969,11 @@ function tapped(hit){
    aside('nose',true)
    return
   }
+ }
+ if(zone==='pom'){
+   director.gesture('boop',side)
+   const line='Hey! That’s attached to my hat.'
+   director.speak(line);say(line,3.6);return
  }
  if(zone==='body'){cue(2,false,null);aside('body',true);return}
  if(zone==='crown'){cue(5,false,null);return}
@@ -17022,8 +17066,8 @@ c.addEventListener('webglcontextlost',()=>{
 // solved 08 hair channel back through the original 04 pendulums.
 function applyPose(actor,physics,pose,dt,initialize,visible=true){
  const {model,ids,fig}=actor,p=model.parameters,raw=p.values
- for(let i=0;i<ids.length;i++)raw[i]=pose[ids[i]]
- if(actor!==original&&blushOverride!==null)raw[ids.length-1]=blushOverride
+ for(let i=0;i<ids.length;i++)raw[i]=pose[ids[i]]??p.defaultValues[i]
+ if(actor!==original&&blushOverride!==null)raw[ids.indexOf('Blush')]=blushOverride
  if(initialize)physics.stabilization(fig.m)
  if(dt>0)physics.evaluate(fig.m,dt)
  if(flow.cloth>.001)for(const id of ['HairSide','HairTip','HairCurl','Tie','Breeze']){
@@ -17062,7 +17106,8 @@ function draw(dt){
   $('caption').classList.toggle('spoken',!performing&&!!text)
   lastPose=pose
   if(poses.open&&blushOverride===null){color.value=Math.round(pose.Blush*100);$('strength').textContent=color.value+'%'}
-  applyPose(actors[current],solver,pose,dt,first,edition!=='04')
+  applyPose(actors[current],fig.phys||solver,pose,dt,first||resetPhysics,edition!=='04')
+  resetPhysics=false
   if(original)applyPose(original,original.fig.phys,pose,dt,first,edition!=='08')
   if(selection>=0)progress.style.transform='scaleX('+(director.progress??1)+')'
   const sceneUI=performing&&selection<0
@@ -17099,11 +17144,15 @@ function draw(dt){
    const bottom=Math.max(narrow?108:79,box.h*.10)/box.h
    desired.h=full?Math.max(1940/Math.max(.22,1-bottom-desired.offset),1560/a):Math.max(890,826/a)
  }
+ if(edition!=='04'&&actors[current].look==='Holly'){
+   const pad=116
+   desired.offset=(desired.offset*desired.h+pad)/(desired.h+pad)
+   desired.h+=pad
+ }
  const blend=paused||reduced||!view?1:1-Math.exp(-dt*7.7)
  if(!view)view={...desired}
  for(const k in view)view[k]+=(desired[k]-view[k])*blend
  view.aspect=a
- const sy=1664/view.h
  const points=centers()
  if(edition==='both'){
    lab.style.setProperty('--split',100*view.gap+'%')
@@ -17115,11 +17164,12 @@ function draw(dt){
  }
  gl.viewport(0,0,c.width,c.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT)
  for(const [i,x] of points.entries()){
-   const renderer=(edition!=='08'&&i===0)?original.r:r
+   const actor=(edition!=='08'&&i===0)?original:actors[current]
+   const renderer=actor.r,sy=2*actor.unit/view.h
    // Clip each portrait to its own half so a sleeve never covers the other model.
    const left=i?Math.floor(c.width/2):0
    const width=points.length===1?c.width:i?c.width-left:Math.floor(c.width/2)
-   matrix.setMatrix(new Float32Array([sy/view.aspect*box.width/width,0,0,0,0,sy,0,0,0,0,1,0,2*(x*box.width-box.x0-left)/width-1,1-2*(view.offset+980/view.h),0,1]))
+   matrix.setMatrix(new Float32Array([sy/view.aspect*box.width/width,0,0,0,0,sy,0,0,0,0,1,0,2*(x*box.width-box.x0-left)/width-1,1-2*(view.offset+actor.origin/view.h),0,1]))
    gl.viewport(left,0,width,c.height)
    renderer.setMvpMatrix(matrix);renderer.setRenderState(null,[left,0,width,c.height]);renderer.drawModel()
  }
@@ -17133,6 +17183,10 @@ function loop(now){
  const dt=last?Math.min(.066,Math.max(.001,(now-last)/1000)):1/60;last=now
  if(!lost&&!document.hidden&&fit()&&(dirty||(!paused&&!closet.open&&!gallery.open)))draw(dt)
  requestAnimationFrame(loop)
+}
+if(new URLSearchParams(location.search).get('outfit')==='holly'){
+ $('message').textContent='Getting Holly in Merlot ready…'
+ await selectLook(3,true)
 }
 if(fit())draw(1/60)
 $('loading').hidden=true;lab.inert=false
